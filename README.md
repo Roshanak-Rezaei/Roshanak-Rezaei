@@ -1,16 +1,17 @@
-## Hi there 👋
+Data Mining Student | Data Science
 
-<!--
-**Roshanak-Rezaei/Roshanak-Rezaei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a graduate student in Data Mining with an academic background in Physics and a strong interest in data analysis, data science, and machine learning.
 
-Here are some ideas to get you started:
+I have completed a Data Science training program at Jahad Daneshgahi, Sharif University of Technology, with a perfect score of 100/100.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills & Tools:
+
+- Python
+- R
+- SQL
+- Tableau
+- Power BI
+
+I'm continuously developing my programming, data analysis, and machine learning skills through academic studies and practical projects.
+
+Always learning, exploring, and growing in the field of data.
